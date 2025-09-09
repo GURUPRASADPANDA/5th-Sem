@@ -1,0 +1,13 @@
+Structure of a C program
+------------------------
+Pre Processor Directions
+#include<stdio.h>
+#define PI 3.141
+
+int main()
+{
+	int radian = 2;
+	float area = PI*radian*radian;
+	printf("Area: %f\n", area);
+	return 0;
+}
